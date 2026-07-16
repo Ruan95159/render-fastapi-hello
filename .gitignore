@@ -39,3 +39,9 @@ venv.bak/
 .vscode/
 *.swp
 *.swo
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
